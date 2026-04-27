@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery - Cent Graphics Portfolio</title>
+  
+  <!-- Google Fonts - Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  
+  <!-- Global Cent Graphics styles -->
+  <link rel="stylesheet" href="/assets/css/brand.css">
+  
+</head>
+<body>
+
+  <!-- Site Header with Logo + Navigation -->
+  <header class="header">
+    <div class="container">
+      <a href="/" class="logo">
+        <img src="/assets/images/logo.png" alt="Cent Graphics Logo">
+      </a>
+      <nav class="nav">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/gallery">Gallery</a>
+        <a href="/contact">Contact</a>
+        <a href="/outro.html">Thank You</a>
+      </nav>
+    </div>
+  </header>
+
+  <header class="cent-hero">
+    <div class="hero-overlay">
+      <h1 class="hero-title">Our Gallery</h1>
+      <p class="hero-subtitle">89+ designs that convert</p>
+    </div>
+  </header>
+
+  <!-- Main Gallery Content -->
+  <main>
+    <section class="gallery-section">
+      <h1 class="headline-gradient" style="text-align:center;">Cent Graphics Portfolio</h1>
+      <div class="accent-line" style="margin:16px auto 40px;"></div>
+      
+      <!-- 1. Child Dedication - 6 -->
+      <h2 class="gallery-title headline-gradient">Child Dedication</h2>
+      <span class="gallery-count">6 Designs Available</span>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/child-1.png" alt="Child Dedication Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Child Dedication 1')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/child-2.png" alt="Child Dedication Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Child Dedication 2')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/child-3.png" alt="Child Dedication Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Child Dedication 3')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/child-4.png" alt="Child Dedication Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Child Dedication 4')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/child-5.png" alt="Child Dedication Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Child Dedication 5')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/child-6.png" alt="Child Dedication Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Child Dedication 6')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- 2. Church Flyers - 15 UPDATED -->
+      <h2 class="gallery-title headline-gradient">Church Flyers</h2>
+      <span class="gallery-count">15 Designs Available</span>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/church-1.png" alt="Church Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Church Flyer 1')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/church-2.png" alt="Church Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Church Flyer 2')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/church-3.png" alt="Church Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Church Flyer 3')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/church-4.png" alt="Church Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Church Flyer 4')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/church-5.png" alt="Church Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Church Flyer 5')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/church-6.png" alt="Church Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Church Flyer 6')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/church-7.png" alt="Church Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Church Flyer 7')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/church-8.png" alt="Church Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Church Flyer 8')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/church-9.png" alt="Church Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Church Flyer 9')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/church-10.png" alt="Church Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Church Flyer 10')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/church-11.png" alt="Church Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Church Flyer 11')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/church-12.png" alt="Church Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Church Flyer 12')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/church-13.png" alt="Church Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Church Flyer 13')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/church-14.png" alt="Church Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Church Flyer 14')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/church-15.png" alt="Church Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Church Flyer 15')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- 3. Business Flyers - 23 -->
+      <h2 class="gallery-title headline-gradient">Business Flyers</h2>
+      <span class="gallery-count">23 Designs Available</span>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-1.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 1')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-2.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 2')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-3.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 3')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-4.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 4')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-5.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 5')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-6.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 6')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-7.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 7')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-8.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 8')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-9.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 9')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-10.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 10')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-11.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 11')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-12.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 12')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-13.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 13')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-14.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 14')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-15.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 15')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-16.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 16')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-17.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 17')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-18.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 18')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-19.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 19')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-20.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 20')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-21.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 21')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-22.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 22')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/business-23.png" alt="Business Flyer Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Business Flyer 23')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- 4. Logos - 14 NEW -->
+      <h2 class="gallery-title headline-gradient">Logos</h2>
+      <span class="gallery-count">14 Designs Available</span>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/logos-1.png" alt="Logo Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Logo Design 1')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/logos-2.png" alt="Logo Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Logo Design 2')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/logos-3.png" alt="Logo Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Logo Design 3')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/logos-4.png" alt="Logo Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Logo Design 4')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/logos-5.png" alt="Logo Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Logo Design 5')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/logos-6.png" alt="Logo Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Logo Design 6')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/logos-7.png" alt="Logo Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Logo Design 7')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/logos-8.png" alt="Logo Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Logo Design 8')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/logos-9.png" alt="Logo Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Logo Design 9')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/logos-10.png" alt="Logo Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Logo Design 10')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/logos-11.png" alt="Logo Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Logo Design 11')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/logos-12.png" alt="Logo Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Logo Design 12')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/logos-13.png" alt="Logo Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Logo Design 13')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/logos-14.png" alt="Logo Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Logo Design 14')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- 5. Burial Designs - 9 NEW -->
+      <h2 class="gallery-title headline-gradient">Burial Designs</h2>
+      <span class="gallery-count">9 Designs Available</span>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/burial-1.png" alt="Burial Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Burial Design 1')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/burial-2.png" alt="Burial Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Burial Design 2')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/burial-3.png" alt="Burial Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Burial Design 3')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/burial-4.png" alt="Burial Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Burial Design 4')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/burial-5.png" alt="Burial Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Burial Design 5')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/burial-6.png" alt="Burial Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Burial Design 6')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/burial-7.png" alt="Burial Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Burial Design 7')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/burial-8.png" alt="Burial Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Burial Design 8')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+                      <img src="/assets/images/burial-9.png" alt="Burial Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Burial Design 9')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- 6. Traditional Marriage - 7 -->
+      <h2 class="gallery-title headline-gradient">Traditional Marriage</h2>
+      <span class="gallery-count">7 Designs Available</span>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/traditional-1.png" alt="Traditional Marriage Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Traditional Marriage 1')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/traditional-2.png" alt="Traditional Marriage Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Traditional Marriage 2')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/traditional-3.png" alt="Traditional Marriage Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Traditional Marriage 3')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/traditional-4.png" alt="Traditional Marriage Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Traditional Marriage 4')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/traditional-5.png" alt="Traditional Marriage Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Traditional Marriage 5')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/traditional-6.png" alt="Traditional Marriage Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Traditional Marriage 6')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/traditional-7.png" alt="Traditional Marriage Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Traditional Marriage 7')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- 7. Wedding - 10 -->
+      <h2 class="gallery-title headline-gradient">Wedding</h2>
+      <span class="gallery-count">10 Designs Available</span>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/wedding-1.png" alt="Wedding Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Wedding Design 1')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/wedding-2.png" alt="Wedding Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Wedding Design 2')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/wedding-3.png" alt="Wedding Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Wedding Design 3')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/wedding-4.png" alt="Wedding Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Wedding Design 4')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/wedding-5.png" alt="Wedding Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Wedding Design 5')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/wedding-6.png" alt="Wedding Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Wedding Design 6')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/wedding-7.png" alt="Wedding Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Wedding Design 7')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/wedding-8.png" alt="Wedding Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Wedding Design 8')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/wedding-9.png" alt="Wedding Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Wedding Design 9')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/wedding-10.png" alt="Wedding Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Wedding Design 10')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- 8. Certificates - 6 -->
+      <h2 class="gallery-title headline-gradient">Certificates</h2>
+      <span class="gallery-count">6 Designs Available</span>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/cert-1.png" alt="Certificate Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Certificate Design 1')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/cert-2.png" alt="Certificate Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Certificate Design 2')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/cert-3.png" alt="Certificate Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Certificate Design 3')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/cert-4.png" alt="Certificate Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Certificate Design 4')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/cert-5.png" alt="Certificate Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Certificate Design 5')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+        <div class="gallery-item">
+          <div class="phone-mockup">
+            <img src="/assets/images/cert-6.png" alt="Certificate Design" loading="lazy">
+          </div>
+          <button onclick="payWithPaystack('Certificate Design 6')" class="btn-paystack">Pay Now</button>
+          <a href="https://wa.me/2349165959496" class="btn-whatsapp" target="_blank">Get Price / Order via WhatsApp</a>
+        </div>
+      </div>
+      
+    </section>
+  </main>
+
+  <!-- Footer / Outro -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <img src="/assets/images/logo.png" alt="Cent Graphics Logo" class="footer-logo">
+          <p>Designs That convert. Based in Uyo, serving Nigeria & beyond.</p>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="/">Home</a>
+          <a href="/about">About</a>
+          <a href="/gallery">Gallery</a>
+          <a href="/contact">Contact</a>
+          <a href="/outro.html">Thank You</a>
+        </div>
+        
+        <div class="footer-contact">
+          <h4>Get In Touch</h4>
+          <a href="https://wa.me/2349165959496" target="_blank">WhatsApp: +234 916 595 9496</a>
+          <a href="mailto:centgraphics32@gmail.com">centgraphics32@gmail.com</a>
+          <a href="https://facebook.com/MillicentUzomba" target="_blank">Facebook</a>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>© 2026 Cent Graphics. All rights reserved.</p>
+        <p class="dev-credit">Designed by NEABII-WEB-TECH | 
+          <a href="https://wa.me/2347043944468" target="_blank">WhatsApp</a> | 
+          <a href="mailto:neabiiglobalventures2016@gmail.com">Email</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+ <!-- Paystack codes here -->
+    
+<script src="https://js.paystack.co/v1/inline.js"></script>
+<script>
+  function payWithPaystack(designName) {
+    let amount = prompt("Enter amount agreed with Cent Graphics for " + designName + " (₦):");
+    if (!amount || isNaN(amount) || amount < 100) {
+      alert("Please enter a valid amount. Minimum ₦100");
+      return;
+    }
+    
+    let handler = PaystackPop.setup({
+      key: 'pk_live_c9309ad3dee53656a90d1deda15757cde4d44154',
+      email: 'customer@email.com',
+      amount: amount * 100,
+      currency: 'NGN',
+      ref: 'CENT_'+Math.floor((Math.random() * 1000000000) + 1),
+      metadata: {
+        custom_fields: [
+          {
+            display_name: "Design Type",
+            variable_name: "design_type", 
+            value: designName
+          }
+        ]
+      },
+      callback: function(response){
+        alert('Payment successful! Ref: ' + response.reference + '. Send this to Cent Graphics on WhatsApp to start your design.');
+        window.open('https://wa.me/2349165959496?text=Hi%20Cent,%20I%20just%20paid%20₦'+amount+'%20for%20'+designName+'.%20My%20ref:%20'+response.reference, '_blank');
+      },
+      onClose: function(){
+        alert('Payment window closed. You can try again or order via WhatsApp.');
+      }
+    });
+    handler.openIframe();
+  }
+</script>
+
+</body>
+</html>

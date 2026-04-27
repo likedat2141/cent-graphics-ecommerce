@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Cent Graphics - Start Your Design Project</title>
+  
+  <!-- Google Fonts - Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  
+  <!-- Global Cent Graphics styles ONLY -->
+  <link rel="stylesheet" href="/assets/css/brand.css">
+  
+</head>
+<body>
+
+  <!-- Site Header with Logo + Navigation -->
+  <header class="header">
+    <div class="container">
+      <a href="/" class="logo">
+        <img src="/assets/images/logo.png" alt="Cent Graphics Logo">
+      </a>
+      <nav class="nav">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/gallery">Gallery</a>
+        <a href="/contact">Contact</a>
+        <a href="/outro.html">Thank You</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Header with Her Dark Image -->
+  <header class="cent-hero">
+    <div class="hero-overlay">
+      <h1 class="hero-title">Contact Cent Graphics</h1>
+      <p class="hero-subtitle">Let’s make your brand unforgettable</p>
+    </div>
+  </header>
+
+  <!-- Contact Section -->
+  <main class="contact-section">
+    <div class="contact-container">
+      
+      <div class="contact-intro">
+        <h2 class="headline-gradient">Ready to Start?</h2>
+        <p>Your next client is already scrolling. Make sure they stop at YOUR design.</p>
+        <p>Message me now. I typically reply within 1 hour during business hours.</p>
+      </div>
+
+      <div class="contact-cards">
+        
+        <!-- WhatsApp Card -->
+        <div class="contact-card whatsapp">
+          <h3>WhatsApp</h3>
+          <p class="contact-detail">+234 916 595 9496</p>
+          <p>Fastest response. Send me your brief, voice note, or sample design.</p>
+          <a href="https://wa.me/2349165959496?text=Hi%20Cent%20Graphics,%20I%20need%20a%20design%20for%20my%20business" class="btn-whatsapp" target="_blank">Chat on WhatsApp</a>
+        </div>
+
+        <!-- Email Card -->
+        <div class="contact-card email">
+          <h3>Email</h3>
+          <p class="contact-detail">centgraphics32@gmail.com</p>
+          <p>Best for detailed briefs, contracts, and sending reference files.</p>
+          <a href="mailto:centgraphics32@gmail.com?subject=Design%20Project%20Inquiry&body=Hi%20Millicent,%0D%0A%0D%0AI%20need%20help%20with:" class="btn-secondary" target="_blank">Send Email</a>
+        </div>
+
+        <!-- Facebook Card -->
+        <div class="contact-card facebook">
+          <h3>Facebook</h3>
+          <p class="contact-detail">Millicent Uzomba</p>
+          <p>See behind-the-scenes, client reviews, and message me directly.</p>
+          <a href="https://facebook.com/MillicentUzomba" class="btn-secondary" target="_blank">Visit Facebook</a>
+        </div>
+
+      </div>
+
+      <div class="business-hours">
+        <h3>Business Hours</h3>
+        <p><strong>Sunday - Friday:</strong> 8:00 AM - 4:00 PM WAT (GMT+1)</p>
+        <p><strong>London UK:</strong> 7:00 AM - 3:00 PM GMT / 8:00 AM - 4:00 PM BST</p>
+        <p><strong>New York EST:</strong> 2:00 AM - 10:00 AM EST / 3:00 AM - 11:00 AM EDT</p>
+        <p><strong>Saturday:</strong> Closed — WhatsApp messages get priority response from 6:30 PM WAT</p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer / Outro -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <img src="/assets/images/logo.png" alt="Cent Graphics Logo" class="footer-logo">
+        <p>Designs That Convert. Based in Uyo, serving Nigeria & beyond.</p>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/gallery">Gallery</a>
+        <a href="/contact">Contact</a>
+        <a href="/outro.html">Thank You</a>
+      </div>
+      
+      <div class="footer-contact">
+        <h4>Get In Touch</h4>
+        <a href="https://wa.me/2349165959496" target="_blank">WhatsApp: +234 916 595 9496</a>
+        <a href="mailto:centgraphics32@gmail.com">centgraphics32@gmail.com</a>
+        <a href="https://facebook.com/MillicentUzomba" target="_blank">Facebook</a>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>© 2026 Cent Graphics. All rights reserved.</p>
+      <p class="dev-credit">Designed by NEABII-WEB-TECH | 
+        <a href="https://wa.me/2347043944468" target="_blank">WhatsApp</a> | 
+        <a href="mailto:neabiiglobalventures2016@gmail.com">Email</a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,19 @@
+// Accordion for "Why Choose Us" sections
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('.why-item h3').forEach(item => {
+    item.addEventListener('click', () => {
+      const parent = item.parentElement;
+      const isActive = parent.classList.contains('active');
+      
+      // Close all accordions first
+      document.querySelectorAll('.why-item').forEach(other => {
+        other.classList.remove('active');
+      });
+      
+      // If it wasn't active, open it
+      if (!isActive) {
+        parent.classList.add('active');
+      }
+    });
+  });
+});

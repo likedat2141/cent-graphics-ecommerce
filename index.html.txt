@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cent Graphics - Designs That Make Clients Stop Scrolling</title>
+  
+  <!-- Google Fonts - Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  
+  <!-- Global Cent Graphics styles ONLY -->
+  <link rel="stylesheet" href="/assets/css/brand.css">
+</head>
+<body>
+
+  <!-- Site Header with Logo + Navigation -->
+  <header class="header">
+    <div class="container">
+      <a href="/" class="logo">
+        <img src="/assets/images/logo.png" alt="Cent Graphics Logo">
+      </a>
+      <nav class="nav">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/gallery">Gallery</a>
+        <a href="/contact">Contact</a>
+        <a href="/outro.html">Thank You</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Header with Her Dark Image -->
+  <header class="cent-hero">
+    <div class="hero-overlay">
+      <h1 class="hero-title">Designs That Convert</h1>
+      <p class="hero-subtitle">61+ brands transformed in Uyo & beyond</p>
+      <a href="https://wa.me/2349165959496?text=Hi%20Cent%20Graphics,%20I%20need%20a%20design%20that%20converts" class="btn-whatsapp hero-cta" target="_blank">Start Your Project</a>
+    </div>
+  </header>
+
+  <!-- Intro Block -->
+  <main>
+    <section class="intro-section">
+      <div class="intro-container">
+        <div class="intro-image">
+          <img src="/assets/images/cent-pix1.png" alt="Uzomba Millicent - Founder of Cent Graphics">
+        </div>
+        <div class="intro-text">
+          <h2 class="headline-gradient">Hi, I’m Uzomba Millicent</h2>
+          <p class="lead">Founder of <strong>Cent Graphics</strong>, based in Uyo, Akwa Ibom State, Nigeria.</p>
+          <p>For <strong>4+ years</strong>, I’ve helped business owners, startups, and churches turn ideas into designs that <strong>stop the scroll, build trust, and drive sales</strong>.</p>
+          <p class="highlight">I don’t do “pretty” for the sake of it. I design for results.</p>
+          
+          <div class="tools">
+            <h3>Tools I Master:</h3>
+            <div class="tool-badges">
+              <span>CorelDRAW</span>
+              <span>Photoshop</span>
+              <span>Canva</span>
+              <span>Adobe Illustrator</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="services-section">
+      <h2 class="headline-gradient">What I Design</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>Event Flyers</h3>
+          <p>Church programs, concerts, business launches that fill seats</p>
+        </div>
+        <div class="service-card">
+          <h3>Business Logos</h3>
+          <p>Memorable brand marks that build instant trust</p>
+        </div>
+        <div class="service-card">
+          <h3>Social Media Kits</h3>
+          <p>Instagram & Facebook posts that stop the scroll</p>
+        </div>
+        <div class="service-card">
+          <h3>Church Posters</h3>
+          <p>Sunday service, crusades, announcements with impact</p>
+        </div>
+        <div class="service-card">
+          <h3>Product Labels</h3>
+          <p>Packaging that sells your product off the shelf</p>
+        </div>
+        <div class="service-card">
+          <h3>Wedding IVs</h3>
+          <p>Elegant digital invites that set the tone</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Preview -->
+    <section class="gallery-preview">
+      <h2 class="headline-gradient">A Few Recent Work</h2>
+      <p>Real designs for real clients in Uyo</p>
+      <div class="preview-grid">
+        <div class="preview-card">
+          <img src="/assets/images/business-21.png" alt="Cent Graphics event flyer design">
+          <span>Event Flyers</span>
+        </div>
+        <div class="preview-card">
+          <img src="/assets/images/business-22.png" alt="Cent Graphics business logo design">
+          <span>Business Logos</span>
+        </div>
+        <div class="preview-card">
+          <img src="/assets/images/business-23.png" alt="Cent Graphics social media design">
+          <span>Social Media Kits</span>
+        </div>
+      <a href="/gallery" class="btn-secondary">View All 61+ Designs</a>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+      <h2>Ready to Make Your Brand Unforgettable?</h2>
+      <p>Your next client is already scrolling. Make sure they stop at YOUR design.</p>
+      <a href="https://wa.me/2349165959496?text=Hi%20Millicent,%20I%20saw%20your%20website.%20I%20need%20a%20design%20for:" class="btn-whatsapp" target="_blank">Chat Me on WhatsApp</a>
+    </section>
+  </main>
+
+  <!-- Footer / Outro -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <img src="/assets/images/logo.png" alt="Cent Graphics Logo" class="footer-logo">
+        <p>Designs That Convert. Based in Uyo, serving Nigeria & beyond.</p>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/gallery">Gallery</a>
+        <a href="/contact">Contact</a>
+        <a href="/outro.html">Thank You</a>
+      </div>
+      
+      <div class="footer-contact">
+        <h4>Get In Touch</h4>
+        <a href="https://wa.me/2349165959496" target="_blank">WhatsApp: +234 916 595 9496</a>
+        <a href="mailto:centgraphics32@gmail.com">centgraphics32@gmail.com</a>
+        <a href="https://facebook.com/MillicentUzomba" target="_blank">Facebook</a>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>© 2026 Cent Graphics. All rights reserved.</p>
+      <p class="dev-credit">Designed by NEABII-WEB-TECH | 
+        <a href="https://wa.me/2347043944468" target="_blank">WhatsApp</a> | 
+        <a href="mailto:neabiiglobalventures2016@gmail.com">Email</a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

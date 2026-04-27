@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Cent Graphics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/brand.css">
+</head>
+<body>
+
+  <!-- Site Header with Logo + Navigation -->
+  <header class="header">
+    <div class="container">
+      <a href="/index.html" class="logo">
+        <img src="/assets/images/logo.png" alt="Cent Graphics">
+      </a>
+      <nav class="nav">
+        <a href="/index.html">Home</a>
+        <a href="/about.html" class="active">About</a>
+        <a href="/gallery.html">Gallery</a>
+        <a href="/contact.html">Contact</a>
+        <a href="/outro.html">Thank You</a>
+      </nav>
+    </div>
+  </header>
+
+  <header class="cent-hero">
+    <div class="hero-overlay">
+      <h1 class="hero-title">About Cent Graphics</h1>
+      <p class="hero-subtitle">The Story Behind The Designs</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="about-section">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-photo">
+            <img src="/assets/images/cent-pix1.png" alt="Millicent Uzomba">
+          </div>
+          <div class="about-text">
+            <h2 class="headline-gradient">Meet Millicent Uzomba</h2>
+            <div class="accent-line"></div>
+            <p class="about-paragraph">
+              I’m Millicent, the creative mind behind Cent Graphics. With 4+ years of experience, 
+              I help businesses, events, and personal brands stand out with visuals that connect and convert.
+            </p>
+            <p class="about-paragraph">
+              My design style is bold, clean, and strategic. Every color, font, and layout is chosen to 
+              tell your story and get results.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="why-section">
+      <div class="container">
+        <h2 class="section-title">Why Choose Cent Graphics?</h2>
+        <div class="accent-line" style="margin:16px auto 40px;"></div>
+        
+        <div class="why-accordion">
+          <div class="why-item">
+            <h3>Fast Turnaround</h3>
+            <div class="why-content">
+              <p>I deliver most designs within 24-48 hours without compromising quality.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <h3>Unlimited Revisions</h3>
+            <div class="why-content">
+              <p>We keep refining until you’re 100% happy. Your satisfaction is my priority.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <h3>Direct WhatsApp Support</h3>
+            <div class="why-content">
+              <p>No middlemen. Chat with me directly for updates, feedback, and quick changes.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <h3>Affordable Pricing</h3>
+            <div class="why-content">
+              <p>Professional quality that fits your budget. Packages for startups to big brands.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center" style="margin-top:40px;">
+          <a href="/contact.html" class="btn-primary">Start Your Project</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="cent-contact-bar">
+      Get in touch: 
+      <a href="https://wa.me/2349165959496" target="_blank">WhatsApp</a> | 
+      <a href="mailto:centgraphics32@gmail.com?subject=Design%20Inquiry" target="_blank">Email: centgraphics32@gmail.com</a> | 
+      <a href="https://facebook.com/MillicentUzomba" target="_blank">Facebook</a>
+    </div>
+    <div class="dev-credit">
+      Designed by NEABII-WEB-TECH | 
+      <a href="https://wa.me/2347043944468" target="_blank">WhatsApp</a> | 
+      <a href="mailto:neabiiglobalventures2016@gmail.com">Email</a>
+    </div>
+  </footer>
+
+  <script src="/assets/js/script.js"></script>
+
+  
+</body>
+</html>
